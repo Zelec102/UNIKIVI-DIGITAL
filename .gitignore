@@ -1,0 +1,15 @@
+# Configurações privadas
+config/conexao.php
+.env
+
+# Ficheiros temporários
+*.log
+*.tmp
+
+# Dependências
+/vendor/
+/node_modules/
+
+# Ficheiros de sistema
+.DS_Store
+Thumbs.db
